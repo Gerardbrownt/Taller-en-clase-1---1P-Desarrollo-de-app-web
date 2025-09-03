@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de HTML5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Mi sitio web</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#seccion1">Sección 1</a></li>
+                <li><a href="#seccion2">Sección 2</a></li>
+                <li><a href="#acerca-de">Acerca de</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h2>Bienvenido</h2>
+            <p>Este es un ejemplo de página web con diferentes etiquetas HTML5 y estilos CSS.</p>
+
+            <section class="cv-hero">
+                <div class="cv-hero__avatar" aria-hidden="true">GA</div>
+                <div class="cv-hero__info">
+                    <h2 class="cv-title">Gerardo Antonio Ordoñez Briones</h2>
+                    <p class="cv-subtitle">Estudiante de Ingeniería en Sistemas · UEES (3er año)</p>
+                    <ul class="cv-tags">
+                        <li class="badge">Guayas, EC</li>
+                        <li class="badge">Desarrollo de Software</li>
+                        <li class="badge">Aprendizaje continuo</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="cv-section">
+                <h3>Información personal</h3>
+                <dl class="cv-dl">
+                    <div>
+                        <dt>Nombre</dt>
+                        <dd>Gerardo Antonio Ordoñez Briones</dd>
+                    </div>
+                    <div>
+                        <dt>Fecha de nacimiento</dt>
+                        <dd>17 de noviembre de 2004</dd>
+                    </div>
+                    <div>
+                        <dt>Educación escolar</dt>
+                        <dd>Unidad Educativa San José La Salle</dd>
+                    </div>
+                    <div>
+                        <dt>Universidad</dt>
+                        <dd>UEES — Ingeniería en Sistemas (3er año)</dd>
+                    </div>
+                </dl>
+            </section>
+        </section>
+
+        <section id="seccion1">
+            <h2>Sección 1</h2>
+            <p>Contenido de la Sección 1</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Columna 1</th>
+                        <th>Columna 2</th>
+                        <th>Columna 3</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Trabajo en equipo</td>
+                        <td>Comunicación</td>
+                        <td>Responsabilidad</td>
+                    </tr>
+                    <tr>
+                        <td>Proactividad</td>
+                        <td>Aprendizaje rápido</td>
+                        <td>Orientación a resultados</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="cv-section">
+                <h3>Formación</h3>
+                <div class="card-grid">
+                    <article class="card">
+                        <h4>UEES — Ingeniería en Sistemas</h4>
+                        <p class="muted">2022 — Actualidad · 3er año</p>
+                        <p>Fundamentos de programación, estructuras de datos y desarrollo web básico.</p>
+                    </article>
+                    <article class="card">
+                        <h4>San José La Salle</h4>
+                        <p class="muted">Bachillerato</p>
+                        <p>Base sólida en ciencias y matemáticas.</p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="cv-section">
+                <h3>Experiencia / Prácticas</h3>
+                <article class="card">
+                    <h4>Skretting (Planta en Durán) — Pasantía no remunerada</h4>
+                    <p class="muted">Pre-universidad</p>
+                    <ul class="checklist">
+                        <li>Exposición al entorno industrial y a procedimientos operativos.</li>
+                        <li>Apoyo en tareas de planta y observación de flujos de trabajo.</li>
+                        <li>Aprendizaje de buenas prácticas de seguridad y orden.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="seccion2">
+            <h2>Sección 2</h2>
+            <p>Contenido de la Sección 2</p>
+
+            <div class="cv-section">
+                <h3>Habilidades</h3>
+                <ul class="skills">
+                    <li><span>HTML5</span><progress value="70" max="100" aria-label="HTML5"></progress></li>
+                    <li><span>CSS3</span><progress value="65" max="100" aria-label="CSS3"></progress></li>
+                    <li><span>Lógica de Programación</span><progress value="75" max="100" aria-label="Lógica de Programación"></progress></li>
+                    <li><span>Git básico</span><progress value="55" max="100" aria-label="Git básico"></progress></li>
+                </ul>
+            </div>
+
+            <div class="cv-section">
+                <h3>Habilidades blandas</h3>
+                <ul class="cv-tags">
+                    <li class="badge">Trabajo en equipo</li>
+                    <li class="badge">Comunicación</li>
+                    <li class="badge">Proactividad</li>
+                    <li class="badge">Responsabilidad</li>
+                    <li class="badge">Aprendizaje rápido</li>
+                    <li class="badge">Orientación a resultados</li>
+                </ul>
+            </div>
+
+            <form action="procesar.php" method="post" class="contact-form">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" value="Gerardo Antonio Ordoñez Briones" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" value="g.ordonezbriones@gmail.com" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" cols="30" required>Hola, soy estudiante de Ingeniería en Sistemas (UEES, 3er año). Busco oportunidades para aprender, aportar en equipo y crecer en desarrollo de software. Gracias por tu tiempo.</textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <div class="cv-section">
+                <h3>Contacto</h3>
+                <ul class="cv-list">
+                    <li><strong>Correo:</strong> <a href="mailto:g.ordonezbriones@gmail.com">g.ordonezbriones@gmail.com</a></li>
+                    <li><strong>GitHub:</strong> <a href="https://github.com/Gerardbrownt" target="_blank" rel="noopener">github.com/Gerardbrownt</a></li>
+                    <li><strong>Ubicación:</strong> Guayas, Ecuador</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="acerca-de">
+            <h2>Acerca de</h2>
+            <p>Información sobre el sitio web o el autor.</p>
+            <ul>
+                <li>Estudiante de UEES con interés en desarrollo de software.</li>
+                <li>Formación previa en San José La Salle.</li>
+                <li>Experiencia de pasantía en Skretting (Durán).</li>
+            </ul>
+
+            <div class="cv-section">
+                <h3>Resumen profesional</h3>
+                <p class="lead">
+                    Estudiante de Ingeniería en Sistemas con foco en desarrollo web y fundamentos de CS. Me motiva aprender por proyectos, sumar al equipo y crecer con disciplina.
+                </p>
+            </div>
+
+            <div class="cv-section">
+                <h3>Intereses</h3>
+                <ul class="cv-tags">
+                    <li class="badge">Desarrollo Web</li>
+                    <li class="badge">Algoritmos</li>
+                    <li class="badge">Buenas Prácticas</li>
+                    <li class="badge">Aprender por proyectos</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Mi sitio web</p>
+    </footer>
+</body>
+</html>
